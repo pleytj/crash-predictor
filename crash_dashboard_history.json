@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-06-14T10:31:36.834609+00:00",
-    "total_score": 4.7159,
-    "crash_probability_pct": 12.306,
-    "indicator_values": {
-      "vix": 19.44,
-      "vol_regime": 19.44,
-      "credit_spread": 2.78,
-      "move": 69.36000061035156,
-      "yield_curve_2s10s": 0.40000000000000036,
-      "fed_balance": 6725397.0,
-      "global_liquidity": 1.4208580501232304,
-      "usd_index": 99.75,
-      "hyg": 79.94000244140625,
-      "sp_breadth": 0.28533871775730957,
-      "nasdaq": 25888.83984375
-    },
-    "indicator_risk_scores": {
-      "vix": 1.244,
-      "vol_regime": 1.113,
-      "credit_spread": 0.0,
-      "move": 0.0,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.175,
-      "hyg": 0.582,
-      "sp_breadth": 0.0,
-      "nasdaq": 0.426
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-06-14T15:17:37.769796+00:00",
     "total_score": 4.7159,
     "crash_probability_pct": 12.306,
@@ -15998,5 +15966,37 @@
       "nasdaq": 3.391
     },
     "stage_label": "CRASH WARNING"
+  },
+  {
+    "timestamp": "2026-11-30T20:13:36.523423+00:00",
+    "total_score": 13.8861,
+    "crash_probability_pct": 71.272,
+    "indicator_values": {
+      "vix": 23.81,
+      "vol_regime": 23.81,
+      "credit_spread": 3.68,
+      "move": 94.57170104980469,
+      "yield_curve_2s10s": 0.23999999999999932,
+      "fed_balance": 6732044.0,
+      "global_liquidity": 0.8792829203559932,
+      "usd_index": 104.38600158691406,
+      "hyg": 76.70500183105469,
+      "sp_breadth": 0.2975136204462574,
+      "nasdaq": 24415.091796875
+    },
+    "indicator_risk_scores": {
+      "vix": 2.139,
+      "vol_regime": 1.604,
+      "credit_spread": 0.408,
+      "move": 0.819,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.031,
+      "global_liquidity": 0.227,
+      "usd_index": 2.608,
+      "hyg": 2.123,
+      "sp_breadth": 0.0,
+      "nasdaq": 2.969
+    },
+    "stage_label": "SEVERE RISK"
   }
 ]
