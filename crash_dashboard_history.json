@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-06-15T13:26:42.993484+00:00",
-    "total_score": 4.6361,
-    "crash_probability_pct": 12.039,
-    "indicator_values": {
-      "vix": 19.44,
-      "vol_regime": 19.44,
-      "credit_spread": 2.78,
-      "move": 69.36000061035156,
-      "yield_curve_2s10s": 0.40000000000000036,
-      "fed_balance": 6725397.0,
-      "global_liquidity": 1.4208580501232304,
-      "usd_index": 99.46399688720703,
-      "hyg": 79.94000244140625,
-      "sp_breadth": 0.28533871775730957,
-      "nasdaq": 25888.83984375
-    },
-    "indicator_risk_scores": {
-      "vix": 1.244,
-      "vol_regime": 1.113,
-      "credit_spread": 0.0,
-      "move": 0.0,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.061,
-      "hyg": 0.582,
-      "sp_breadth": 0.0,
-      "nasdaq": 0.426
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-06-15T18:01:51.514621+00:00",
     "total_score": 3.1642,
     "crash_probability_pct": 8.371,
@@ -15998,5 +15966,37 @@
       "nasdaq": 2.882
     },
     "stage_label": "SEVERE RISK"
+  },
+  {
+    "timestamp": "2026-12-02T04:27:15.188976+00:00",
+    "total_score": 12.8865,
+    "crash_probability_pct": 64.838,
+    "indicator_values": {
+      "vix": 21.96,
+      "vol_regime": 21.96,
+      "credit_spread": 3.6,
+      "move": 90.54810333251953,
+      "yield_curve_2s10s": 0.1899999999999995,
+      "fed_balance": 6732044.0,
+      "global_liquidity": 0.8792829203559932,
+      "usd_index": 104.72599792480469,
+      "hyg": 76.23999786376953,
+      "sp_breadth": 0.29577159860413205,
+      "nasdaq": 24800.046875
+    },
+    "indicator_risk_scores": {
+      "vix": 1.653,
+      "vol_regime": 1.221,
+      "credit_spread": 0.36,
+      "move": 0.685,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.031,
+      "global_liquidity": 0.227,
+      "usd_index": 2.707,
+      "hyg": 2.622,
+      "sp_breadth": 0.0,
+      "nasdaq": 2.021
+    },
+    "stage_label": "HIGH RISK"
   }
 ]
