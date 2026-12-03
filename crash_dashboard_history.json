@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-06-16T21:47:00.597576+00:00",
-    "total_score": 2.926,
-    "crash_probability_pct": 7.869,
-    "indicator_values": {
-      "vix": 16.2,
-      "vol_regime": 16.2,
-      "credit_spread": 2.66,
-      "move": 67.27649688720703,
-      "yield_curve_2s10s": 0.39999999999999947,
-      "fed_balance": 6725397.0,
-      "global_liquidity": 1.4208580501232304,
-      "usd_index": 99.55400085449219,
-      "hyg": 80.02999877929688,
-      "sp_breadth": 0.282768906129928,
-      "nasdaq": 26376.34375
-    },
-    "indicator_risk_scores": {
-      "vix": 0.56,
-      "vol_regime": 0.245,
-      "credit_spread": 0.0,
-      "move": 0.0,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.097,
-      "hyg": 0.476,
-      "sp_breadth": 0.617,
-      "nasdaq": 0.0
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-06-17T11:57:18.297540+00:00",
     "total_score": 2.9624,
     "crash_probability_pct": 7.637,
@@ -15998,5 +15966,37 @@
       "nasdaq": 2.214
     },
     "stage_label": "HIGH RISK"
+  },
+  {
+    "timestamp": "2026-12-03T20:08:36.218929+00:00",
+    "total_score": 10.9163,
+    "crash_probability_pct": 49.346,
+    "indicator_values": {
+      "vix": 18.38,
+      "vol_regime": 18.38,
+      "credit_spread": 3.48,
+      "move": 91.69719696044922,
+      "yield_curve_2s10s": 0.21999999999999975,
+      "fed_balance": 6732044.0,
+      "global_liquidity": 0.8792829203559932,
+      "usd_index": 104.99500274658203,
+      "hyg": 76.31500244140625,
+      "sp_breadth": 0.2975855121965702,
+      "nasdaq": 24730.734375
+    },
+    "indicator_risk_scores": {
+      "vix": 0.838,
+      "vol_regime": 0.416,
+      "credit_spread": 0.288,
+      "move": 0.723,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.031,
+      "global_liquidity": 0.227,
+      "usd_index": 2.781,
+      "hyg": 2.492,
+      "sp_breadth": 0.0,
+      "nasdaq": 2.099
+    },
+    "stage_label": "ELEVATED RISK"
   }
 ]
