@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-06-16T18:09:28.837791+00:00",
-    "total_score": 2.6859,
-    "crash_probability_pct": 7.185,
-    "indicator_values": {
-      "vix": 16.2,
-      "vol_regime": 16.2,
-      "credit_spread": 2.66,
-      "move": 69.36000061035156,
-      "yield_curve_2s10s": 0.39000000000000057,
-      "fed_balance": 6725397.0,
-      "global_liquidity": 1.4208580501232304,
-      "usd_index": 99.53800201416016,
-      "hyg": 80.05500030517578,
-      "sp_breadth": 0.283009095982632,
-      "nasdaq": 26541.87890625
-    },
-    "indicator_risk_scores": {
-      "vix": 0.56,
-      "vol_regime": 0.245,
-      "credit_spread": 0.0,
-      "move": 0.0,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.09,
-      "hyg": 0.357,
-      "sp_breadth": 0.57,
-      "nasdaq": 0.0
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-06-16T21:47:00.597576+00:00",
     "total_score": 2.926,
     "crash_probability_pct": 7.869,
@@ -15996,6 +15964,38 @@
       "hyg": 2.512,
       "sp_breadth": 0.0,
       "nasdaq": 2.202
+    },
+    "stage_label": "HIGH RISK"
+  },
+  {
+    "timestamp": "2026-12-03T15:51:20.707604+00:00",
+    "total_score": 11.0734,
+    "crash_probability_pct": 51.111,
+    "indicator_values": {
+      "vix": 18.38,
+      "vol_regime": 18.38,
+      "credit_spread": 3.48,
+      "move": 92.33679962158203,
+      "yield_curve_2s10s": 0.21999999999999975,
+      "fed_balance": 6732044.0,
+      "global_liquidity": 0.8792829203559932,
+      "usd_index": 105.00800323486328,
+      "hyg": 76.29000091552734,
+      "sp_breadth": 0.29728548360916124,
+      "nasdaq": 24668.96484375
+    },
+    "indicator_risk_scores": {
+      "vix": 0.838,
+      "vol_regime": 0.416,
+      "credit_spread": 0.288,
+      "move": 0.745,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.031,
+      "global_liquidity": 0.227,
+      "usd_index": 2.785,
+      "hyg": 2.516,
+      "sp_breadth": 0.0,
+      "nasdaq": 2.214
     },
     "stage_label": "HIGH RISK"
   }
