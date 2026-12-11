@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-06-23T10:43:25.018552+00:00",
-    "total_score": 3.9524,
-    "crash_probability_pct": 10.09,
-    "indicator_values": {
-      "vix": 16.78,
-      "vol_regime": 16.78,
-      "credit_spread": 2.66,
-      "move": 65.38999938964844,
-      "yield_curve_2s10s": 0.2699999999999996,
-      "fed_balance": 6736424.0,
-      "global_liquidity": 1.5679515007464486,
-      "usd_index": 101.1780014038086,
-      "hyg": 79.94000244140625,
-      "sp_breadth": 0.28158626054293157,
-      "nasdaq": 26166.599609375
-    },
-    "indicator_risk_scores": {
-      "vix": 0.637,
-      "vol_regime": 0.279,
-      "credit_spread": 0.0,
-      "move": 0.0,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.705,
-      "hyg": 0.571,
-      "sp_breadth": 0.81,
-      "nasdaq": 0.254
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-06-23T16:06:13.369255+00:00",
     "total_score": 3.87,
     "crash_probability_pct": 10.329,
@@ -15998,5 +15966,37 @@
       "nasdaq": 3.253
     },
     "stage_label": "HIGH RISK"
+  },
+  {
+    "timestamp": "2026-12-11T00:09:26.105233+00:00",
+    "total_score": 13.5857,
+    "crash_probability_pct": 70.388,
+    "indicator_values": {
+      "vix": 20.73,
+      "vol_regime": 20.73,
+      "credit_spread": 3.65,
+      "move": 86.0886001586914,
+      "yield_curve_2s10s": 0.13999999999999968,
+      "fed_balance": 6743107.0,
+      "global_liquidity": 0.9048686945261296,
+      "usd_index": 105.6969985961914,
+      "hyg": 75.94999694824219,
+      "sp_breadth": 0.3017057569296375,
+      "nasdaq": 23334.33984375
+    },
+    "indicator_risk_scores": {
+      "vix": 1.243,
+      "vol_regime": 0.93,
+      "credit_spread": 0.39,
+      "move": 0.536,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.02,
+      "global_liquidity": 0.201,
+      "usd_index": 2.978,
+      "hyg": 2.685,
+      "sp_breadth": 0.0,
+      "nasdaq": 4.0
+    },
+    "stage_label": "SEVERE RISK"
   }
 ]
