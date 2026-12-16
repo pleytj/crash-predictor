@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-06-29T12:08:44.218355+00:00",
-    "total_score": 5.7077,
-    "crash_probability_pct": 16.059,
-    "indicator_values": {
-      "vix": 18.89,
-      "vol_regime": 18.89,
-      "credit_spread": 2.78,
-      "move": 66.79000091552734,
-      "yield_curve_2s10s": 0.3100000000000005,
-      "fed_balance": 6735645.0,
-      "global_liquidity": 1.7093361103291742,
-      "usd_index": 101.2040023803711,
-      "hyg": 79.83000183105469,
-      "sp_breadth": 0.2884950415999234,
-      "nasdaq": 25297.619140625
-    },
-    "indicator_risk_scores": {
-      "vix": 1.039,
-      "vol_regime": 0.939,
-      "credit_spread": 0.0,
-      "move": 0.0,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.703,
-      "hyg": 0.773,
-      "sp_breadth": 0.0,
-      "nasdaq": 1.451
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-06-29T16:41:42.517738+00:00",
     "total_score": 4.3328,
     "crash_probability_pct": 11.071,
@@ -15996,6 +15964,38 @@
       "hyg": 2.506,
       "sp_breadth": 0.0,
       "nasdaq": 4.0
+    },
+    "stage_label": "CRASH WARNING"
+  },
+  {
+    "timestamp": "2026-12-16T17:57:22.664088+00:00",
+    "total_score": 16.6226,
+    "crash_probability_pct": 86.177,
+    "indicator_values": {
+      "vix": 25.4,
+      "vol_regime": 25.4,
+      "credit_spread": 3.91,
+      "move": 87.04630279541016,
+      "yield_curve_2s10s": 0.14000000000000057,
+      "fed_balance": 6743107.0,
+      "global_liquidity": 0.9048686945261296,
+      "usd_index": 106.59500122070312,
+      "hyg": 75.94999694824219,
+      "sp_breadth": 0.3010930159283374,
+      "nasdaq": 23288.34765625
+    },
+    "indicator_risk_scores": {
+      "vix": 2.561,
+      "vol_regime": 2.041,
+      "credit_spread": 0.546,
+      "move": 0.568,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.02,
+      "global_liquidity": 0.201,
+      "usd_index": 3.235,
+      "hyg": 2.599,
+      "sp_breadth": 0.0,
+      "nasdaq": 3.974
     },
     "stage_label": "CRASH WARNING"
   }
