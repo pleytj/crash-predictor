@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-06-30T21:03:09.041810+00:00",
-    "total_score": 3.1678,
-    "crash_probability_pct": 8.385,
-    "indicator_values": {
-      "vix": 17.65,
-      "vol_regime": 17.65,
-      "credit_spread": 2.8,
-      "move": 71.95890045166016,
-      "yield_curve_2s10s": 0.28000000000000025,
-      "fed_balance": 6735645.0,
-      "global_liquidity": 1.7093361103291742,
-      "usd_index": 101.16200256347656,
-      "hyg": 79.97000122070312,
-      "sp_breadth": 0.2849203887510339,
-      "nasdaq": 26213.71875
-    },
-    "indicator_risk_scores": {
-      "vix": 0.753,
-      "vol_regime": 0.33,
-      "credit_spread": 0.0,
-      "move": 0.065,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.684,
-      "hyg": 0.387,
-      "sp_breadth": 0.0,
-      "nasdaq": 0.0
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-07-01T10:48:25.863038+00:00",
     "total_score": 3.1165,
     "crash_probability_pct": 7.981,
@@ -15996,6 +15964,38 @@
       "hyg": 2.251,
       "sp_breadth": 0.542,
       "nasdaq": 2.295
+    },
+    "stage_label": "SEVERE RISK"
+  },
+  {
+    "timestamp": "2026-12-17T22:46:00.063389+00:00",
+    "total_score": 13.7516,
+    "crash_probability_pct": 70.534,
+    "indicator_values": {
+      "vix": 23.77,
+      "vol_regime": 23.77,
+      "credit_spread": 3.89,
+      "move": 87.841796875,
+      "yield_curve_2s10s": 0.1900000000000004,
+      "fed_balance": 6749679.0,
+      "global_liquidity": 0.9851417711850834,
+      "usd_index": 106.04900360107422,
+      "hyg": 76.26000213623047,
+      "sp_breadth": 0.2955891801238968,
+      "nasdaq": 24420.17578125
+    },
+    "indicator_risk_scores": {
+      "vix": 2.132,
+      "vol_regime": 1.474,
+      "credit_spread": 0.534,
+      "move": 0.595,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.0,
+      "global_liquidity": 0.0,
+      "usd_index": 3.069,
+      "hyg": 2.22,
+      "sp_breadth": 0.579,
+      "nasdaq": 2.197
     },
     "stage_label": "SEVERE RISK"
   }
