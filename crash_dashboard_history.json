@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-07-02T10:14:20.500437+00:00",
-    "total_score": 3.9693,
-    "crash_probability_pct": 10.001,
-    "indicator_values": {
-      "vix": 16.45,
-      "vol_regime": 16.45,
-      "credit_spread": 2.75,
-      "move": 66.79000091552734,
-      "yield_curve_2s10s": 0.3000000000000007,
-      "fed_balance": 6735645.0,
-      "global_liquidity": 1.7093361103291742,
-      "usd_index": 101.02799987792969,
-      "hyg": 79.58999633789062,
-      "sp_breadth": 0.2861644508521973,
-      "nasdaq": 26040.029296875
-    },
-    "indicator_risk_scores": {
-      "vix": 0.593,
-      "vol_regime": 0.26,
-      "credit_spread": 0.0,
-      "move": 0.0,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.628,
-      "hyg": 1.093,
-      "sp_breadth": 0.0,
-      "nasdaq": 0.0
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-07-02T15:29:48.662422+00:00",
     "total_score": 3.769,
     "crash_probability_pct": 9.914,
@@ -15993,6 +15961,38 @@
       "fed_balance": 0.0,
       "global_liquidity": 0.0,
       "usd_index": 3.183,
+      "hyg": 2.476,
+      "sp_breadth": 0.573,
+      "nasdaq": 1.13
+    },
+    "stage_label": "HIGH RISK"
+  },
+  {
+    "timestamp": "2026-12-19T13:14:24.509735+00:00",
+    "total_score": 11.3221,
+    "crash_probability_pct": 52.514,
+    "indicator_values": {
+      "vix": 20.38,
+      "vol_regime": 20.38,
+      "credit_spread": 3.71,
+      "move": 87.04000091552734,
+      "yield_curve_2s10s": 0.1800000000000006,
+      "fed_balance": 6749679.0,
+      "global_liquidity": 0.9851417711850834,
+      "usd_index": 106.29000091552734,
+      "hyg": 76.04000091552734,
+      "sp_breadth": 0.2956323141032752,
+      "nasdaq": 24888.1796875
+    },
+    "indicator_risk_scores": {
+      "vix": 1.127,
+      "vol_regime": 0.753,
+      "credit_spread": 0.426,
+      "move": 0.568,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.0,
+      "global_liquidity": 0.0,
+      "usd_index": 3.138,
       "hyg": 2.476,
       "sp_breadth": 0.573,
       "nasdaq": 1.13
