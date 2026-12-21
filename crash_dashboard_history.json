@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-07-04T09:30:39.040799+00:00",
-    "total_score": 3.926,
-    "crash_probability_pct": 9.88,
-    "indicator_values": {
-      "vix": 16.59,
-      "vol_regime": 16.59,
-      "credit_spread": 2.75,
-      "move": 66.79000091552734,
-      "yield_curve_2s10s": 0.3100000000000005,
-      "fed_balance": 6724564.0,
-      "global_liquidity": 1.264520820997808,
-      "usd_index": 100.85700225830078,
-      "hyg": 79.70999908447266,
-      "sp_breadth": 0.288555003099371,
-      "nasdaq": 25832.669921875
-    },
-    "indicator_risk_scores": {
-      "vix": 0.612,
-      "vol_regime": 0.268,
-      "credit_spread": 0.0,
-      "move": 0.0,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.561,
-      "hyg": 0.902,
-      "sp_breadth": 0.0,
-      "nasdaq": 0.425
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-07-04T14:45:20.335536+00:00",
     "total_score": 3.926,
     "crash_probability_pct": 9.88,
@@ -15998,5 +15966,37 @@
       "nasdaq": 1.13
     },
     "stage_label": "HIGH RISK"
+  },
+  {
+    "timestamp": "2026-12-21T16:51:38.028707+00:00",
+    "total_score": 10.308,
+    "crash_probability_pct": 44.778,
+    "indicator_values": {
+      "vix": 17.39,
+      "vol_regime": 17.39,
+      "credit_spread": 3.65,
+      "move": 86.8655014038086,
+      "yield_curve_2s10s": 0.1800000000000006,
+      "fed_balance": 6749679.0,
+      "global_liquidity": 0.9851417711850834,
+      "usd_index": 106.19999694824219,
+      "hyg": 76.03500366210938,
+      "sp_breadth": 0.29370024780952064,
+      "nasdaq": 24911.71875
+    },
+    "indicator_risk_scores": {
+      "vix": 0.719,
+      "vol_regime": 0.314,
+      "credit_spread": 0.39,
+      "move": 0.562,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.0,
+      "global_liquidity": 0.0,
+      "usd_index": 3.109,
+      "hyg": 2.458,
+      "sp_breadth": 0.751,
+      "nasdaq": 1.008
+    },
+    "stage_label": "ELEVATED RISK"
   }
 ]
