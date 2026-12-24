@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-07-07T20:56:46.917767+00:00",
-    "total_score": 3.6798,
-    "crash_probability_pct": 9.61,
-    "indicator_values": {
-      "vix": 15.57,
-      "vol_regime": 15.57,
-      "credit_spread": 2.72,
-      "move": 70.25060272216797,
-      "yield_curve_2s10s": 0.35000000000000053,
-      "fed_balance": 6724564.0,
-      "global_liquidity": 1.264520820997808,
-      "usd_index": 101.09700012207031,
-      "hyg": 79.76000213623047,
-      "sp_breadth": 0.2871835195695581,
-      "nasdaq": 25818.689453125
-    },
-    "indicator_risk_scores": {
-      "vix": 0.476,
-      "vol_regime": 0.208,
-      "credit_spread": 0.0,
-      "move": 0.008,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.649,
-      "hyg": 0.811,
-      "sp_breadth": 0.0,
-      "nasdaq": 0.508
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-07-08T15:33:45.363641+00:00",
     "total_score": 4.6551,
     "crash_probability_pct": 13.048,
@@ -15989,6 +15957,38 @@
       "vol_regime": 0.215,
       "credit_spread": 0.33,
       "move": 0.425,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.0,
+      "global_liquidity": 0.0,
+      "usd_index": 3.06,
+      "hyg": 1.9,
+      "sp_breadth": 0.626,
+      "nasdaq": 0.336
+    },
+    "stage_label": "NORMAL"
+  },
+  {
+    "timestamp": "2026-12-24T23:26:33.082776+00:00",
+    "total_score": 8.0796,
+    "crash_probability_pct": 28.646,
+    "indicator_values": {
+      "vix": 15.68,
+      "vol_regime": 15.68,
+      "credit_spread": 3.55,
+      "move": 82.73310089111328,
+      "yield_curve_2s10s": 0.16999999999999993,
+      "fed_balance": 6749679.0,
+      "global_liquidity": 0.6985528432248744,
+      "usd_index": 106.06400299072266,
+      "hyg": 76.37000274658203,
+      "sp_breadth": 0.2943004361503465,
+      "nasdaq": 25187.150390625
+    },
+    "indicator_risk_scores": {
+      "vix": 0.491,
+      "vol_regime": 0.215,
+      "credit_spread": 0.33,
+      "move": 0.424,
       "yield_curve_2s10s": 0.0,
       "fed_balance": 0.0,
       "global_liquidity": 0.0,
