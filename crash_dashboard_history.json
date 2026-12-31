@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-07-14T15:02:27.975106+00:00",
-    "total_score": 4.2155,
-    "crash_probability_pct": 11.408,
-    "indicator_values": {
-      "vix": 17.16,
-      "vol_regime": 17.16,
-      "credit_spread": 2.69,
-      "move": 69.55000305175781,
-      "yield_curve_2s10s": 0.34999999999999964,
-      "fed_balance": 6735609.0,
-      "global_liquidity": 1.2520803457055467,
-      "usd_index": 100.7239990234375,
-      "hyg": 79.63500213623047,
-      "sp_breadth": 0.28415925751333143,
-      "nasdaq": 26084.810546875
-    },
-    "indicator_risk_scores": {
-      "vix": 0.688,
-      "vol_regime": 0.418,
-      "credit_spread": 0.0,
-      "move": 0.0,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.347,
-      "hyg": 0.93,
-      "sp_breadth": 0.525,
-      "nasdaq": 0.115
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-07-14T20:20:37.856660+00:00",
     "total_score": 4.8631,
     "crash_probability_pct": 13.465,
@@ -15998,5 +15966,37 @@
       "nasdaq": 1.369
     },
     "stage_label": "ELEVATED RISK"
+  },
+  {
+    "timestamp": "2026-12-31T15:16:25.175219+00:00",
+    "total_score": 10.9663,
+    "crash_probability_pct": 50.964,
+    "indicator_values": {
+      "vix": 16.82,
+      "vol_regime": 16.82,
+      "credit_spread": 3.56,
+      "move": 93.3915023803711,
+      "yield_curve_2s10s": 0.22000000000000064,
+      "fed_balance": 6758063.0,
+      "global_liquidity": 0.8922100835730644,
+      "usd_index": 107.11199951171875,
+      "hyg": 75.88500213623047,
+      "sp_breadth": 0.29491203541689337,
+      "nasdaq": 24572.783203125
+    },
+    "indicator_risk_scores": {
+      "vix": 0.643,
+      "vol_regime": 0.281,
+      "credit_spread": 0.336,
+      "move": 0.78,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.0,
+      "global_liquidity": 0.0,
+      "usd_index": 3.36,
+      "hyg": 2.506,
+      "sp_breadth": 0.485,
+      "nasdaq": 1.696
+    },
+    "stage_label": "HIGH RISK"
   }
 ]
