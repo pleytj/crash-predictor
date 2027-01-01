@@ -1,37 +1,5 @@
 [
   {
-    "timestamp": "2026-07-15T20:17:41.076027+00:00",
-    "total_score": 3.8926,
-    "crash_probability_pct": 10.271,
-    "indicator_values": {
-      "vix": 16.5,
-      "vol_regime": 16.5,
-      "credit_spread": 2.72,
-      "move": 75.03260040283203,
-      "yield_curve_2s10s": 0.40000000000000036,
-      "fed_balance": 6735609.0,
-      "global_liquidity": 1.2520803457055467,
-      "usd_index": 100.52300262451172,
-      "hyg": 79.80999755859375,
-      "sp_breadth": 0.28215047748379996,
-      "nasdaq": 26269.2265625
-    },
-    "indicator_risk_scores": {
-      "vix": 0.6,
-      "vol_regime": 0.262,
-      "credit_spread": 0.0,
-      "move": 0.168,
-      "yield_curve_2s10s": 0.0,
-      "fed_balance": 0.0,
-      "global_liquidity": 0.0,
-      "usd_index": 1.269,
-      "hyg": 0.56,
-      "sp_breadth": 1.169,
-      "nasdaq": 0.0
-    },
-    "stage_label": "NORMAL"
-  },
-  {
     "timestamp": "2026-07-16T09:27:06.897424+00:00",
     "total_score": 3.6399,
     "crash_probability_pct": 9.112,
@@ -15969,6 +15937,38 @@
   },
   {
     "timestamp": "2027-01-01T15:48:50.611816+00:00",
+    "total_score": 12.1984,
+    "crash_probability_pct": 59.255,
+    "indicator_values": {
+      "vix": 16.82,
+      "vol_regime": 16.82,
+      "credit_spread": 3.56,
+      "move": 100.29000091552734,
+      "yield_curve_2s10s": 0.22999999999999954,
+      "fed_balance": 6750637.0,
+      "global_liquidity": 0.7148852974404691,
+      "usd_index": 107.44000244140625,
+      "hyg": 75.58000183105469,
+      "sp_breadth": 0.29488120877979546,
+      "nasdaq": 24493.169921875
+    },
+    "indicator_risk_scores": {
+      "vix": 0.643,
+      "vol_regime": 0.281,
+      "credit_spread": 0.336,
+      "move": 1.165,
+      "yield_curve_2s10s": 0.0,
+      "fed_balance": 0.0,
+      "global_liquidity": 0.0,
+      "usd_index": 3.458,
+      "hyg": 2.777,
+      "sp_breadth": 0.489,
+      "nasdaq": 1.871
+    },
+    "stage_label": "HIGH RISK"
+  },
+  {
+    "timestamp": "2027-01-01T20:51:52.578161+00:00",
     "total_score": 12.1984,
     "crash_probability_pct": 59.255,
     "indicator_values": {
